@@ -14,14 +14,14 @@ typedef struct _MY_LDR_DATA_TABLE_ENTRY {
 } MY_LDR_DATA_TABLE_ENTRY, * PMY_LDR_DATA_TABLE_ENTRY;
 
 PVOID GetNtdllBase() {
-    // 第1步：读取 PEB 地址
+    // 第1步：读取 PEB 地址 1
     PEB* pPeb = (PEB*)__readgsqword(0x60);
     if (!pPeb) {
         std::cout << "Failed to read PEB" << std::endl;
         return NULL;
     }
 
-    // 第2步：从 PEB 获取 LDR 数据
+    // 第2步：从 PEB 获取 LDR 数据 wmwm
     PEB_LDR_DATA* pLdr = pPeb->Ldr;
     if (!pLdr) {
         std::cout << "Failed to get Ldr" << std::endl;
