@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VanillaInjectot/VanillaInjectot.vcxproj" Id="909faabd-df7e-40cd-92c7-b4209b2a9dc5" />
+</Solution>
